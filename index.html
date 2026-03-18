@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>GLOBO.COM</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f5f5f5;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+        background: white;
+    }
+
+    /* NOTÍCIA PRINCIPAL */
+    .hero {
+        position: relative;
+    }
+
+    .hero img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+    }
+
+    .hero-text {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        color: white;
+        font-size: 28px;
+        font-weight: bold;
+        max-width: 80%;
+    }
+
+    /* FAIXA VERMELHA */
+    .manchetes {
+        background: #d60000;
+        color: white;
+        display: flex;
+        justify-content: space-around;
+        padding: 15px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+
+    .manchete {
+        width: 30%;
+        font-weight: bold;
+    }
+
+    /* GRID DE NOTÍCIAS */
+    .grid {
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .card {
+        width: 33%;
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .card h3 {
+        color: #d60000;
+        font-size: 20px;
+    }
+
+    .card p {
+        color: #555;
+        font-size: 14px;
+    }
+
+    .bullet {
+        color: #d60000;
+        font-weight: bold;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- NOTÍCIA PRINCIPAL -->
+    <div class="hero">
+        <img src="trumpisentado.png" alt="">
+        <div class="hero-text">
+            Trump afirma que 'tudo foi destruído' no Irã e promete 3ª onda de ataques
+        </div>
+    </div>
+
+    <!-- FAIXA VERMELHA -->
+    <div class="manchetes">
+        <div class="manchete">• Israel ataca reunião que definiria o novo líder do Irã, diz jornal</div>
+        <div class="manchete">• Agência: estrondos são ouvidos em Dubai, Abu Dhabi e Doha; SIGA</div>
+        <div class="manchete">• General do Irã ameaça centros econômicos do Oriente Médio</div>
+    </div>
+
+    <!-- NOTÍCIAS -->
+    <div class="grid">
+
+        <div class="card">
+            <img src="multidao.png">
+            <h3>Multidão no Irã vai a funeral de crianças; ONU pede apuração</h3>
+            <p><span class="bullet">•</span> Escalada nuclear pode ser fatal, diz especialista</p>
+        </div>
+
+        <div class="card">
+            <img src="trumpi.png">
+            <h3>Trump ameaça usar bases da Espanha sem autorização</h3>
+            <p><span class="bullet">•</span> O que está por trás do conflito entre EUA e Irã?</p>
+        </div>
+
+        <div class="card">
+            <img src="drone.png">
+            <h3>Valores da guerra: drones de US$ 20 mil x mísseis de US$ 4 mi</h3>
+            <p><span class="bullet">•</span> Emirados criam corredor de segurança para voos</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
